@@ -18,7 +18,7 @@
 
 ```javascript
 const Reza = {
-    location: "Jakarta, Indonesia 🇮🇩",
+    location: "Jakarta, Indonesia",
     role: "Fullstack Web Developer",
     focus: "Frontend & Backend Development",
 };
