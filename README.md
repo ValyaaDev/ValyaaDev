@@ -48,7 +48,7 @@ const Reza = {
 <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 
-<a href="https://wa.me/+62895403273485">
+<a href="https://wa.me/+6288223808711">
 <img src="https://img.shields.io/badge/WhatsApp-0077B5?style=for-the-badge&logo=WhatsApp&logoColor=white"/>
 </a>
 
