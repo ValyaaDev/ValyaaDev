@@ -30,7 +30,7 @@ const Reza = {
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,javascript,php,python,java,cpp,c" />
+<img src="https://skillicons.dev/icons?i=nodejs,react,laravel,nextjs,express,vue,tailwind,mysql,mongodb" />
 
 </div>
 
